@@ -1,0 +1,24 @@
+{
+  "id": "mascote_001",
+  "nome": "",
+  "elemento": "",
+  "raridade": "",
+  "linha_evolutiva": [
+    "egg",
+    "baby",
+    "juvenile",
+    "hero",
+    "divine"
+  ],
+  "cor_principal": "",
+  "cores_secundarias": [],
+  "silhueta": "",
+  "personalidade": "",
+  "estilo": "modern_high_detail_pixel_art",
+  "canvas": "128x128",
+  "fundo": "transparent",
+  "proporcao": "chibi_heroic",
+  "luz_principal": "upper_left",
+  "outline": "dark_consistent",
+  "observacoes": "sprite mestre aprovado"
+}
